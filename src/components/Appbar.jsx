@@ -1,11 +1,10 @@
-import { useEffect, useState } from "react";
+import { useState } from "react";
 import {useNavigate} from "react-router-dom";
-import { useRecoilState, useRecoilValue, useSetRecoilState } from "recoil";
+import {  useRecoilValue, useSetRecoilState } from "recoil";
 import { authState } from "../authenticate/auth.js";
 import { userRoleState } from "../authenticate/selectors/userRole";
-import { BookOpenIcon, Bars3BottomRightIcon, XMarkIcon } from '@heroicons/react/24/solid'
-import axios from "axios";
-import InitUser from "./InitUser.jsx";
+import { Bars3BottomRightIcon, XMarkIcon } from '@heroicons/react/24/solid'
+
 
 function Appbar() {
     const navigate = useNavigate();
